@@ -29,27 +29,31 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Navigation active state on scroll (Scroll Spy)
-  const sections = document.querySelectorAll('section');
+  const sections = document.querySelectorAll('section[id]');
   const navLinks = document.querySelectorAll('.nav-link');
 
-  window.addEventListener('scroll', () => {
-    let current = '';
+  if (sections.length > 0 && navLinks.length > 0) {
+    window.addEventListener('scroll', () => {
+      let current = '';
 
-    sections.forEach(section => {
-      const sectionTop = section.offsetTop;
-      const sectionHeight = section.clientHeight;
-      if (pageYOffset >= (sectionTop - 150)) {
-        current = section.getAttribute('id');
-      }
-    });
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        if (window.scrollY >= (sectionTop - 150)) {
+          current = section.getAttribute('id') || '';
+        }
+      });
 
-    navLinks.forEach(link => {
-      link.classList.remove('active');
-      if (link.getAttribute('href').includes(current)) {
-        link.classList.add('active');
-      }
-    });
-  });
+      if (!current) return;
+
+      navLinks.forEach(link => {
+        const href = link.getAttribute('href') || '';
+        link.classList.remove('active');
+        if (href === `#${current}` || href === `/#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    }, { passive: true });
+  }
 
   // Back to Top Button
   const backToTopBtn = document.getElementById('back-to-top');
@@ -60,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
       } else {
         backToTopBtn.classList.remove('show');
       }
-    });
+    }, { passive: true });
 
     backToTopBtn.addEventListener('click', () => {
       window.scrollTo({
@@ -72,24 +76,29 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Intersection Observer for Fade-in Scroll Animations
   const fadeElements = document.querySelectorAll('.fade-in');
-  const fadeObserverOptions = {
-    root: null,
-    threshold: 0.1,
-    rootMargin: "0px 0px -50px 0px"
-  };
+  const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+    fadeElements.forEach(el => el.classList.add('visible'));
+  } else {
+    const fadeObserverOptions = {
+      root: null,
+      threshold: 0.1,
+      rootMargin: "0px 0px -50px 0px"
+    };
 
-  const fadeObserver = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target); // Only animate once
-      }
+    const fadeObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target); // Only animate once
+        }
+      });
+    }, fadeObserverOptions);
+
+    fadeElements.forEach(el => {
+      fadeObserver.observe(el);
     });
-  }, fadeObserverOptions);
-
-  fadeElements.forEach(el => {
-    fadeObserver.observe(el);
-  });
+  }
 
   // Contact Form Submission
   const contactForm = document.getElementById('contact-form');

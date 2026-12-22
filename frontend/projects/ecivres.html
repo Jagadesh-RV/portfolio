@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcivreS — Multi-Role Service Marketplace | Jagadesh Ravikumar</title>
+  <meta name="description" content="EcivreS is a multi-role service marketplace application under development by Jagadesh Ravikumar using React Native, NestJS, Node.js, PostgreSQL, Prisma ORM, JWT, Zustand, and React Native Keychain.">
+  <meta name="author" content="Jagadesh Ravikumar">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#475569">
+  <link rel="canonical" href="__SITE_URL__/projects/ecivres">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Jagadesh Ravikumar">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="__SITE_URL__/projects/ecivres">
+  <meta property="og:title" content="EcivreS — Multi-Role Service Marketplace | Jagadesh Ravikumar">
+  <meta property="og:description" content="Mobile-first multi-role service marketplace connecting customers and service providers across approximately 11 user roles with NestJS, PostgreSQL, and Prisma ORM.">
+  <meta property="og:image" content="__SITE_URL__/images/og-jagadesh-ravikumar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="EcivreS — Jagadesh Ravikumar Software Developer Portfolio">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EcivreS — Multi-Role Service Marketplace | Jagadesh Ravikumar">
+  <meta name="twitter:description" content="Multi-role service marketplace under development by Jagadesh Ravikumar using React Native, NestJS, PostgreSQL, and Prisma ORM.">
+  <meta name="twitter:image" content="__SITE_URL__/images/og-jagadesh-ravikumar.jpg">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <noscript>
+    <style>.fade-in { opacity: 1 !important; transform: none !important; }</style>
+  </noscript>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "__SITE_URL__/" },
+          { "@type": "ListItem", "position": 2, "name": "Projects", "item": "__SITE_URL__/#projects" },
+          { "@type": "ListItem", "position": 3, "name": "EcivreS", "item": "__SITE_URL__/projects/ecivres" }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "__SITE_URL__/projects/ecivres#software",
+        "name": "EcivreS",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Android, iOS",
+        "url": "__SITE_URL__/projects/ecivres",
+        "description": "Multi-role service marketplace application under development connecting customers and service providers across approximately 11 user roles, built with React Native, NestJS, Node.js, PostgreSQL, Prisma ORM, JWT, Zustand, and React Native Keychain.",
+        "author": {
+          "@type": "Person",
+          "@id": "__SITE_URL__/#person",
+          "name": "Jagadesh Ravikumar",
+          "url": "__SITE_URL__/"
+        },
+        "keywords": "EcivreS, Service Marketplace, React Native, NestJS, PostgreSQL, Prisma ORM, JWT, RBAC, Multi-Role Architecture"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav class="navbar" aria-label="Primary navigation">
+      <div class="container nav-container">
+        <a href="/" class="logo-container" style="align-items: center; gap: 12px;">
+          <img src="/images/jr-logo-icon.png" alt="Jagadesh Ravikumar JR logo" class="nav-logo" width="44" height="44" decoding="async">
+          <div class="logo-text">
+            <span class="logo-name">Jagadesh Ravikumar</span>
+            <span class="logo-title">Software Developer</span>
+          </div>
+        </a>
+        <div class="nav-links" id="nav-links">
+          <a href="/" class="nav-link">Home</a>
+          <a href="/#about" class="nav-link">About</a>
+          <a href="/#experience" class="nav-link">Experience</a>
+          <a href="/#skills" class="nav-link">Skills</a>
+          <a href="/#projects" class="nav-link active">Projects</a>
+          <a href="/#research" class="nav-link">Research</a>
+          <a href="/#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="flex items-center gap-4 nav-right-actions">
+          <a href="/Jagadesh_Resume.pdf" download="Jagadesh_Resume.pdf" class="btn btn-primary">
+            <i class="fa-solid fa-download" aria-hidden="true"></i> Download Resume
+          </a>
+        </div>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">EcivreS</span>
+        </nav>
+
+        <div class="project-detail-hero">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="section-kicker">Multi-Role Service Marketplace</span>
+            <span class="status-badge in-dev">Under Development</span>
+          </div>
+          <h1 class="project-detail-title">EcivreS</h1>
+          <p class="text-muted text-lg" style="line-height: 1.8;">
+            EcivreS is a mobile-first, multi-role service marketplace application currently under development by
+            Jagadesh Ravikumar. It is designed to connect customers and service providers through a structured service
+            discovery and booking ecosystem spanning approximately 11 user roles.
+          </p>
+        </div>
+
+        <div class="story-grid mt-10">
+          <article class="feature-card">
+            <span class="feature-tag">Problem Statement</span>
+            <h2>Unstructured service discovery</h2>
+            <p>Service marketplaces need strict role boundaries, secure mobile session management, and clear customer-to-provider workflows to handle diverse service categories reliably.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-tag">Architecture</span>
+            <h2>Mobile-first + NestJS backend</h2>
+            <p>A React Native client using Zustand and React Native Keychain connects to a custom NestJS backend backed by PostgreSQL and Prisma ORM with JWT access/refresh tokens and RBAC.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-tag">Status Note</span>
+            <h2>In active development</h2>
+            <p>EcivreS is under development; core authentication, multi-role schema, and backend foundations are distinguished below from broader planned marketplace and growth modules.</p>
+          </article>
+        </div>
+
+        <div class="card mt-10">
+          <h2 class="font-bold text-xl mb-4">System Architecture</h2>
+          <div class="arch-svg-wrap">
+            <svg viewBox="0 0 820 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="EcivreS architecture diagram showing React Native mobile client with Zustand and Keychain connected to NestJS backend with JWT and RBAC, Prisma ORM, and PostgreSQL">
+              <rect x="20" y="35" width="210" height="120" rx="14" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+              <text x="125" y="72" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1d1d1f">React Native App</text>
+              <text x="125" y="96" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#52525b">Zustand State Stores</text>
+              <text x="125" y="118" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#52525b">React Native Keychain</text>
+              <text x="125" y="138" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#1e40af">Secure Token Storage</text>
+
+              <line x1="230" y1="95" x2="310" y2="95" stroke="#334155" stroke-width="2" marker-end="url(#arrow-ecivres)"/>
+              <text x="270" y="84" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#52525b">Access / Refresh</text>
+
+              <rect x="315" y="30" width="230" height="130" rx="14" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+              <text x="430" y="66" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1d1d1f">Custom NestJS Backend</text>
+              <text x="430" y="90" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#52525b">JWT Auth &amp; Refresh Rotation</text>
+              <text x="430" y="112" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#52525b">RBAC (~11 User Roles)</text>
+              <text x="430" y="134" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#52525b">Prisma ORM Data Layer</text>
+
+              <line x1="545" y1="95" x2="625" y2="95" stroke="#334155" stroke-width="2" marker-end="url(#arrow-ecivres)"/>
+              <text x="585" y="84" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#52525b">Prisma</text>
+
+              <rect x="630" y="50" width="165" height="90" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+              <text x="712" y="88" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1e40af">PostgreSQL</text>
+              <text x="712" y="110" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#52525b">Relational Schema</text>
+
+              <defs>
+                <marker id="arrow-ecivres" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                  <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+                </marker>
+              </defs>
+            </svg>
+          </div>
+        </div>
+
+        <div class="detail-grid-2 mt-10">
+          <div class="card">
+            <h2 class="font-bold text-xl mb-4">Core Architecture &amp; Implemented Areas</h2>
+            <ul class="project-detail-list">
+              <li>Mobile-first application architecture with React Native and Zustand</li>
+              <li>Custom NestJS backend with Node.js, PostgreSQL, and Prisma ORM</li>
+              <li>JWT authentication with access and refresh token management</li>
+              <li>Secure on-device token storage using React Native Keychain</li>
+              <li>Role-based access control (RBAC) designed around ~11 user roles</li>
+              <li>Customer and provider workflow foundations and profile management</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h2 class="font-bold text-xl mb-4">Planned &amp; Expanding Marketplace Areas</h2>
+            <ul class="project-detail-list">
+              <li>Full service discovery and structured booking ecosystem</li>
+              <li>Location-based service categories</li>
+              <li>Invitations and QR-based growth features</li>
+              <li>Expanded cross-role operational workflows as development continues</li>
+            </ul>
+            <p class="note-box mt-4">
+              Planned marketplace capabilities are explicitly labeled as under development and are not presented as
+              launched or production-deployed features.
+            </p>
+          </div>
+        </div>
+
+        <div class="card mt-10">
+          <h2 class="font-bold text-xl mb-4">Technology Stack</h2>
+          <div class="flex gap-2 flex-wrap">
+            <span class="tag">React Native</span>
+            <span class="tag">NestJS</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Prisma ORM</span>
+            <span class="tag">JWT</span>
+            <span class="tag">Zustand</span>
+            <span class="tag">React Native Keychain</span>
+          </div>
+        </div>
+
+        <div class="flex gap-4 mt-10 flex-wrap">
+          <a href="/projects/tamad" class="btn btn-outline">Previous: TaMaD</a>
+          <a href="/projects/greengrid-ai" class="btn btn-primary">Next: GreenGrid AI <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container py-8 border-t flex justify-between items-center flex-wrap gap-4">
+    <p class="text-sm text-muted">© 2026 Jagadesh Ravikumar. All rights reserved.</p>
+    <div class="site-footer-links">
+      <a href="/">Home</a>
+      <a href="/projects/tamad">TaMaD</a>
+      <a href="/projects/greengrid-ai">GreenGrid AI</a>
+      <a href="/projects/segora">SEGORA</a>
+      <a href="https://github.com/Jagadesh-RV" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/jagadesh-r-b6aba62a8/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+
+</html>
