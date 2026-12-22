@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaMaD — Task Management &amp; Productivity Platform | Jagadesh Ravikumar</title>
+  <meta name="description" content="TaMaD is a task management and productivity platform by Jagadesh Ravikumar built with React.js, Vite, Tailwind CSS, Node.js, Express.js, MongoDB, Redis, Firebase Authentication, JWT, Socket.IO, and Zustand.">
+  <meta name="author" content="Jagadesh Ravikumar">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#475569">
+  <link rel="canonical" href="__SITE_URL__/projects/tamad">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Jagadesh Ravikumar">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="__SITE_URL__/projects/tamad">
+  <meta property="og:title" content="TaMaD — Task Management &amp; Productivity Platform | Jagadesh Ravikumar">
+  <meta property="og:description" content="Task management, project workflows, RBAC, REST APIs, Redis, Socket.IO real-time communication, and Zustand state management by Jagadesh Ravikumar.">
+  <meta property="og:image" content="__SITE_URL__/images/og-jagadesh-ravikumar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TaMaD — Jagadesh Ravikumar Software Developer Portfolio">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TaMaD — Task Management &amp; Productivity Platform | Jagadesh Ravikumar">
+  <meta name="twitter:description" content="Full-stack task management and productivity platform built by Jagadesh Ravikumar.">
+  <meta name="twitter:image" content="__SITE_URL__/images/og-jagadesh-ravikumar.jpg">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <noscript>
+    <style>.fade-in { opacity: 1 !important; transform: none !important; }</style>
+  </noscript>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "__SITE_URL__/" },
+          { "@type": "ListItem", "position": 2, "name": "Projects", "item": "__SITE_URL__/#projects" },
+          { "@type": "ListItem", "position": 3, "name": "TaMaD", "item": "__SITE_URL__/projects/tamad" }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "__SITE_URL__/projects/tamad#software",
+        "name": "TaMaD",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "Web",
+        "url": "__SITE_URL__/projects/tamad",
+        "description": "TaMaD is a task management and productivity platform supporting structured task organization, collaborative workflows, project management, RBAC, REST APIs, Redis, Socket.IO real-time communication, and Zustand state management.",
+        "author": {
+          "@type": "Person",
+          "@id": "__SITE_URL__/#person",
+          "name": "Jagadesh Ravikumar",
+          "url": "__SITE_URL__/"
+        },
+        "keywords": "TaMaD, Task Management, Productivity Platform, React.js, Vite, Tailwind CSS, Node.js, Express.js, MongoDB, Redis, Socket.IO, Zustand, JWT, Firebase Authentication"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav class="navbar" aria-label="Primary navigation">
+      <div class="container nav-container">
+        <a href="/" class="logo-container" style="align-items: center; gap: 12px;">
+          <img src="/images/jr-logo-icon.png" alt="Jagadesh Ravikumar JR logo" class="nav-logo" width="44" height="44" decoding="async">
+          <div class="logo-text">
+            <span class="logo-name">Jagadesh Ravikumar</span>
+            <span class="logo-title">Software Developer</span>
+          </div>
+        </a>
+        <div class="nav-links" id="nav-links">
+          <a href="/" class="nav-link">Home</a>
+          <a href="/#about" class="nav-link">About</a>
+          <a href="/#experience" class="nav-link">Experience</a>
+          <a href="/#skills" class="nav-link">Skills</a>
+          <a href="/#projects" class="nav-link active">Projects</a>
+          <a href="/#research" class="nav-link">Research</a>
+          <a href="/#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="flex items-center gap-4 nav-right-actions">
+          <a href="/Jagadesh_Resume.pdf" download="Jagadesh_Resume.pdf" class="btn btn-primary">
+            <i class="fa-solid fa-download" aria-hidden="true"></i> Download Resume
+          </a>
+        </div>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">TaMaD</span>
+        </nav>
+
+        <div class="project-detail-hero">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="section-kicker">Task Management &amp; Productivity Platform</span>
+            <span class="status-badge">Full-Stack Application</span>
+          </div>
+          <h1 class="project-detail-title">TaMaD</h1>
+          <p class="text-muted text-lg" style="line-height: 1.8;">
+            TaMaD is a productivity and task-management platform developed by Jagadesh Ravikumar to support structured
+            task organization, collaborative workflows, project management, and real-time communication.
+          </p>
+        </div>
+
+        <div class="story-grid mt-10">
+          <article class="feature-card">
+            <span class="feature-tag">Problem Statement</span>
+            <h2>Disconnected tasks &amp; collaboration</h2>
+            <p>Managing personal priorities alongside team projects often requires switching between separate task trackers, messaging tools, and dashboards, leading to fragmented workflows and missed context.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-tag">Solution</span>
+            <h2>Structured productivity ecosystem</h2>
+            <p>TaMaD combines structured task and project organization, priorities, reminders, labels, role-based access control, and real-time Socket.IO communication in a responsive React.js web application.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-tag">Development Status</span>
+            <h2>Active full-stack build</h2>
+            <p>Core web application architecture, REST APIs, MongoDB models, authentication, Redis, Socket.IO, and Zustand stores are implemented. TaMaD Meet integration (retaining LiveKit) is in planning rather than claimed as deployed.</p>
+          </article>
+        </div>
+
+        <div class="card mt-10">
+          <h2 class="font-bold text-xl mb-4">Architecture Flow</h2>
+          <div class="arch-svg-wrap">
+            <svg viewBox="0 0 820 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TaMaD application architecture diagram showing React.js frontend with Zustand connecting to Express.js API, Socket.IO, MongoDB, Redis, and Firebase/JWT auth">
+              <rect x="20" y="55" width="180" height="90" rx="14" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+              <text x="110" y="92" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1d1d1f">React.js + Vite</text>
+              <text x="110" y="114" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#52525b">Tailwind CSS · Zustand</text>
+
+              <line x1="200" y1="85" x2="290" y2="85" stroke="#475569" stroke-width="2" marker-end="url(#arrow-tamad)"/>
+              <line x1="200" y1="120" x2="290" y2="120" stroke="#475569" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow-tamad)"/>
+              <text x="245" y="76" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#52525b">REST + JWT</text>
+              <text x="245" y="140" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#52525b">Socket.IO</text>
+
+              <rect x="295" y="40" width="210" height="120" rx="14" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+              <text x="400" y="78" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1d1d1f">Node.js + Express.js</text>
+              <text x="400" y="100" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#52525b">REST APIs · RBAC · JWT</text>
+              <text x="400" y="122" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#52525b">Firebase Auth Integration</text>
+              <text x="400" y="144" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#1e40af">Socket.IO Real-time Layer</text>
+
+              <line x1="505" y1="75" x2="595" y2="60" stroke="#475569" stroke-width="2" marker-end="url(#arrow-tamad)"/>
+              <line x1="505" y1="125" x2="595" y2="140" stroke="#475569" stroke-width="2" marker-end="url(#arrow-tamad)"/>
+
+              <rect x="600" y="25" width="190" height="65" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+              <text x="695" y="54" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#166534">MongoDB</text>
+              <text x="695" y="74" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#52525b">Data Models &amp; Persistence</text>
+
+              <rect x="600" y="110" width="190" height="65" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+              <text x="695" y="139" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#1e40af">Redis</text>
+              <text x="695" y="159" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#52525b">Caching &amp; Realtime Support</text>
+
+              <defs>
+                <marker id="arrow-tamad" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                  <path d="M0,0 L0,6 L9,3 z" fill="#475569"/>
+                </marker>
+              </defs>
+            </svg>
+          </div>
+        </div>
+
+        <div class="detail-grid-2 mt-10">
+          <div class="card">
+            <h2 class="font-bold text-xl mb-4">Key Features &amp; Implementation Areas</h2>
+            <ul class="project-detail-list">
+              <li>Task management with priorities, reminders, and labels</li>
+              <li>Project management and collaborative workflows</li>
+              <li>Authentication via Firebase Authentication and JWT</li>
+              <li>Role-based access control (RBAC)</li>
+              <li>REST API development with Express.js and MongoDB data models</li>
+              <li>Redis integration and real-time communication with Socket.IO</li>
+              <li>Multiple Zustand state-management stores for modular frontend state</li>
+              <li>Responsive dashboards built with React.js, Vite, and Tailwind CSS</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h2 class="font-bold text-xl mb-4">Planned &amp; Architectural Decisions</h2>
+            <ul class="project-detail-list">
+              <li><strong>TaMaD Meet (Planned):</strong> Integration planning for in-app meetings while retaining LiveKit as the media layer.</li>
+              <li><strong>Multi-store State Design:</strong> Splitting frontend state across multiple Zustand stores to keep task, project, auth, and UI updates maintainable.</li>
+              <li><strong>Auth Strategy:</strong> Combining Firebase Authentication with JWT and RBAC checks on protected backend endpoints.</li>
+              <li><strong>Realtime Layer:</strong> Using Socket.IO alongside Redis integration for responsive collaborative updates.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card mt-10">
+          <h2 class="font-bold text-xl mb-4">Technology Stack</h2>
+          <div class="flex gap-2 flex-wrap">
+            <span class="tag">React.js</span>
+            <span class="tag">Vite</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express.js</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Redis</span>
+            <span class="tag">Firebase Authentication</span>
+            <span class="tag">JWT</span>
+            <span class="tag">Socket.IO</span>
+            <span class="tag">Zustand</span>
+          </div>
+        </div>
+
+        <div class="flex gap-4 mt-10 flex-wrap">
+          <a href="/projects/ecivres" class="btn btn-primary">Next Project: EcivreS <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a href="/#projects" class="btn btn-outline">Back to Projects</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container py-8 border-t flex justify-between items-center flex-wrap gap-4">
+    <p class="text-sm text-muted">© 2026 Jagadesh Ravikumar. All rights reserved.</p>
+    <div class="site-footer-links">
+      <a href="/">Home</a>
+      <a href="/projects/ecivres">EcivreS</a>
+      <a href="/projects/greengrid-ai">GreenGrid AI</a>
+      <a href="/projects/segora">SEGORA</a>
+      <a href="https://github.com/Jagadesh-RV" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/jagadesh-r-b6aba62a8/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,12 @@
+/* TEAM */
+Name: Jagadesh Ravikumar
+Role: Software Developer | Full-Stack Developer | Backend Engineer
+Location: Coimbatore, Tamil Nadu, India
+GitHub: https://github.com/Jagadesh-RV
+LinkedIn: https://www.linkedin.com/in/jagadesh-r-b6aba62a8/
+Contact: jagadeshrvs@gmail.com
+
+/* SITE */
+Standards: HTML5, CSS3, JavaScript (ES6+), Schema.org JSON-LD
+Components: Static Frontend, Vercel Serverless API
+Last Updated: 2026-12-22

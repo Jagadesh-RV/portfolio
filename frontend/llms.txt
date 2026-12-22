@@ -1,0 +1,49 @@
+# Jagadesh Ravikumar — Software Developer Portfolio
+
+> Official portfolio of Jagadesh Ravikumar, a Software Developer, Full-Stack Developer, and Backend Engineer based in Coimbatore, Tamil Nadu, India, pursuing a B.E. in Computer Science and Engineering at PPG Institute of Technology (2023–2027 Expected).
+
+## Identity
+
+- Name: Jagadesh Ravikumar
+- Professional Title: Software Developer | Full-Stack Developer | Backend Engineer
+- Location: Coimbatore, Tamil Nadu, India
+- Education: B.E. Computer Science and Engineering, PPG Institute of Technology (2023–2027 Expected)
+- Languages: English, Tamil
+- Contact Email: jagadeshrvs@gmail.com
+- GitHub: https://github.com/Jagadesh-RV
+- LinkedIn: https://www.linkedin.com/in/jagadesh-r-b6aba62a8/
+
+## Key Pages
+
+- [Portfolio Homepage](__SITE_URL__/): Identity, About Me, Professional Experience, Technical Skills, Featured Projects, Research & Innovation, Education, Certifications, Achievements, FAQ, and Contact.
+- [TaMaD](__SITE_URL__/projects/tamad): Task management and productivity platform built with React.js, Vite, Tailwind CSS, Node.js, Express.js, MongoDB, Redis, Firebase Authentication, JWT, Socket.IO, and Zustand. TaMaD Meet integration (retaining LiveKit) is planned.
+- [EcivreS](__SITE_URL__/projects/ecivres): Multi-role service marketplace application under development using React Native, NestJS, Node.js, PostgreSQL, Prisma ORM, JWT, Zustand, and React Native Keychain (~11 user roles).
+- [GreenGrid AI – Niral Thiruvizha](__SITE_URL__/projects/greengrid-ai): Agricultural management initiative (not healthcare) supporting digital farming workflows, crop monitoring, and advisory capabilities. Selected for Niral Thiruvizha with ₹15,000 innovation funding (grant funding, not commercial revenue).
+- [SEGORA](__SITE_URL__/projects/segora): Proposed Secure AI Agent Authorization and Governance Framework covering identity verification, RAG policy retrieval, deterministic authorization, risk assessment, human approval workflows, controlled tool execution, and tamper-evident audit logging. Clearly distinguished as a proposed research framework.
+- [Resume (PDF)](__SITE_URL__/Jagadesh_Resume.pdf): Downloadable resume PDF.
+
+## Professional Experience
+
+- Full Stack Developer Intern — KreupAI Technologies (June 2026 – September 2026, Remote): Worked on AuraOS HCM (Next.js, React, TypeScript, Tailwind CSS, REST APIs, PostgreSQL), developing frontend modules, backend API functionality, PostgreSQL data models, and resolving integration issues.
+- Software Developer Intern — Wedzat Technologies Private Limited (June 2026 – September 2026, Hybrid): Developed reusable React.js components, integrated REST APIs, handled API data flow/validation/error handling, debugged issues, and worked with Git/GitHub in an Agile workflow.
+- Smart India Hackathon 2024 Participant: Built the Smart Ambulance System prototype with real-time tracking and IoT integration.
+
+## Technical Skills
+
+- Programming Languages: Java, JavaScript, TypeScript, Python, SQL
+- Frontend: React.js, Next.js, React Native, HTML5, CSS3, Tailwind CSS, Vite
+- Backend: Node.js, Express.js, NestJS, REST API Development, Spring Boot
+- Database & ORM: PostgreSQL, MySQL, MongoDB, Redis, Prisma ORM
+- Authentication & Architecture: JWT, RBAC, Access and Refresh Tokens, WebSockets, Microservices Concepts, API Architecture
+- Tools: Git, GitHub, Docker, Postman, Swagger, Nginx
+- Cloud & DevOps: AWS Fundamentals, CI/CD Fundamentals, Docker-based Development
+- AI: LLM Integrations, RAG, AI-powered Automation, AI Agent Governance
+
+## Certifications
+
+- Java Full Stack Development
+- UiPath Automation Explorer
+- Infosys Springboard – Node.js
+- Database Management (MongoDB & RDBMS)
+- Mastering Docker Certification
+- API Development: Firebase Backend as a Service

@@ -1,135 +1,87 @@
 module.exports = {
   hero: {
-    name: 'Jagadesh R',
-    title: 'Full Stack Developer | Associate Software Engineer Aspirant',
-    tagline: 'Building scalable web applications with React, Node.js and modern technologies',
-    location: 'Tamil Nadu, India',
-    availability: 'Open to Internships & Full-Time Opportunities'
+    name: 'Jagadesh Ravikumar',
+    title: 'Software Developer | Full-Stack Developer | Backend Engineer',
+    tagline: 'Building full-stack applications, scalable backend systems, and AI-powered solutions',
+    location: 'Coimbatore, Tamil Nadu, India'
   },
-  stats: [
-    { label: 'Major Projects', value: '3+', icon: '🚀' },
-    { label: 'Technical Skills', value: '12+', icon: '⚡' },
-    { label: 'Certifications', value: '6+', icon: '🏆' },
-    { label: 'Hackathons', value: '1+', icon: '💡' }
-  ],
   about: {
-    bio: 'I am a Computer Science and Engineering student at PPG Institute of Technology with strong skills in Full Stack Development, JavaScript, React, Node.js, PHP and MySQL. I enjoy building real-world software solutions, participating in hackathons, and developing scalable applications that solve practical problems.',
+    bio: 'Jagadesh Ravikumar is a Software Developer, Full-Stack Developer, and Backend Engineer based in Coimbatore, Tamil Nadu, India, pursuing a B.E. in Computer Science and Engineering at PPG Institute of Technology (2023–2027 Expected).',
+    education: {
+      degree: 'B.E. Computer Science and Engineering',
+      institution: 'PPG Institute of Technology',
+      period: '2023–2027 (Expected)',
+      location: 'Coimbatore, Tamil Nadu, India'
+    },
     skills: {
-      frontend: ['HTML', 'CSS', 'JavaScript', 'React'],
-      backend: ['Node.js', 'PHP', 'MySQL'],
-      tools: ['Git', 'GitHub', 'MongoDB', 'Java', 'Python', 'C++']
+      languages: ['Java', 'JavaScript', 'TypeScript', 'Python', 'SQL'],
+      frontend: ['React.js', 'Next.js', 'React Native', 'HTML5', 'CSS3', 'Tailwind CSS', 'Vite'],
+      backend: ['Node.js', 'Express.js', 'NestJS', 'REST API Development', 'Spring Boot'],
+      databasesAndOrm: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'Prisma ORM'],
+      authAndArchitecture: ['JWT', 'RBAC', 'Access and Refresh Tokens', 'WebSockets', 'Microservices Concepts', 'API Architecture'],
+      tools: ['Git', 'GitHub', 'Docker', 'Postman', 'Swagger', 'Nginx'],
+      cloudAndDevOps: ['AWS Fundamentals', 'CI/CD Fundamentals', 'Docker-based Development'],
+      ai: ['LLM Integrations', 'RAG', 'AI-powered Automation', 'AI Agent Governance']
     }
   },
   projects: [
     {
-      id: 1,
-      title: 'GreenGrid AI',
-      category: 'AI + IoT',
-      description: 'AI-powered smart agricultural system using IoT sensors, weather analytics and machine learning to provide intelligent farming recommendations.',
-      tech: ['React', 'Node.js', 'Python', 'IoT', 'MongoDB'],
-      year: '2026',
-      color: '#00ff87',
-      featured: true
+      id: 'tamad',
+      title: 'TaMaD',
+      category: 'Task Management and Productivity Platform',
+      status: 'Active Build (TaMaD Meet planned with LiveKit)',
+      description: 'Productivity and task-management platform supporting structured task organization, collaborative workflows, project management, RBAC, and real-time communication.',
+      tech: ['React.js', 'Vite', 'Tailwind CSS', 'Node.js', 'Express.js', 'MongoDB', 'Redis', 'Firebase Authentication', 'JWT', 'Socket.IO', 'Zustand'],
+      path: '/projects/tamad'
     },
     {
-      id: 2,
-      title: 'Smart Ambulance System',
-      category: 'IoT Platform',
-      description: 'Real-time ambulance tracking and patient vital monitoring platform developed for Smart India Hackathon.',
-      tech: ['Node.js', 'IoT', 'JavaScript', 'MySQL'],
-      year: '2024',
-      color: '#ff6b35',
-      featured: true
+      id: 'ecivres',
+      title: 'EcivreS',
+      category: 'Multi-Role Service Marketplace',
+      status: 'Under Development',
+      description: 'Mobile-first multi-role service marketplace connecting customers and service providers across approximately 11 user roles with NestJS, PostgreSQL, Prisma ORM, and secure JWT token storage.',
+      tech: ['React Native', 'NestJS', 'Node.js', 'PostgreSQL', 'Prisma ORM', 'JWT', 'Zustand', 'React Native Keychain'],
+      path: '/projects/ecivres'
     },
     {
-      id: 3,
-      title: 'News Bias Detection',
-      category: 'AI/ML',
-      description: 'Machine learning based system for detecting bias in news articles using NLP and deep learning techniques.',
-      tech: ['Python', 'Machine Learning', 'NLP'],
-      year: '2025',
-      color: '#a855f7',
-      featured: true
+      id: 'greengrid-ai',
+      title: 'GreenGrid AI – Niral Thiruvizha',
+      category: 'Agricultural Management and AI Application',
+      status: 'Selected for Niral Thiruvizha (₹15,000 innovation funding)',
+      description: 'Agricultural management initiative supporting digital agricultural workflows, crop monitoring, and advisory capabilities.',
+      tech: ['React.js', 'Node.js', 'MongoDB', 'REST APIs'],
+      path: '/projects/greengrid-ai'
     },
     {
-      id: 4,
-      title: 'Meridian CMS',
-      category: 'Backend',
-      description: 'Headless CMS handling 2M+ content requests daily. Built with a GraphQL API, Redis caching layers, and Postgres full-text search.',
-      tech: ['Node.js', 'GraphQL', 'PostgreSQL', 'Redis'],
-      year: '2024',
-      color: '#ff6b35',
-      accent: '#0a0a0a',
-      featured: true
-    },
-    {
-      id: 5,
-      title: 'Spatial UI Kit',
-      category: 'Frontend',
-      description: 'Open-source component library for spatial/AR interfaces. 2k+ GitHub stars, used in production by 15+ companies.',
-      tech: ['React', 'TypeScript', 'CSS Custom Properties', 'Storybook'],
-      year: '2023',
-      color: '#a855f7',
-      accent: '#0a0a0a',
-      featured: true
-    },
-    {
-      id: 6,
-      title: 'FinFlow Dashboard',
-      category: 'Full-Stack',
-      description: 'Real-time financial analytics dashboard with live market data, portfolio tracking, and AI-powered insights.',
-      tech: ['Next.js', 'D3.js', 'Prisma', 'tRPC'],
-      year: '2023',
-      color: '#06b6d4',
-      accent: '#0a0a0a',
-      featured: false
-    },
-    {
-      id: 7,
-      title: 'Echelon E-Commerce',
-      category: 'Full-Stack',
-      description: 'High-performance e-commerce platform processing $2M+ monthly transactions with 99.9% uptime SLA.',
-      tech: ['Next.js', 'Stripe', 'PostgreSQL', 'Vercel'],
-      year: '2023',
-      color: '#f59e0b',
-      accent: '#0a0a0a',
-      featured: false
-    },
-    {
-      id: 8,
-      title: 'Luminary Mobile',
-      category: 'Mobile',
-      description: 'Cross-platform wellness app with AI coaching, biometric integrations, and 50k+ active users.',
-      tech: ['React Native', 'Expo', 'Node.js', 'ML Kit'],
-      year: '2022',
-      color: '#10b981',
-      accent: '#0a0a0a',
-      featured: false
+      id: 'segora',
+      title: 'SEGORA',
+      category: 'AI Security, Agent Governance and Research',
+      status: 'Proposed Research Framework',
+      description: 'Secure AI Agent Authorization and Governance Framework covering identity verification, RAG policy retrieval, deterministic authorization, risk assessment, human approval workflows, controlled tool execution, and tamper-evident audit logging.',
+      tech: ['RAG', 'Authorization', 'AI Agent Governance', 'Audit Logging'],
+      path: '/projects/segora'
     }
   ],
   experience: [
     {
-      role: 'Senior Frontend Engineer',
-      company: 'Vercel',
-      period: '2023 – Present',
-      desc: 'Leading performance initiatives across the dashboard product. Reduced bundle size by 40% and improved Core Web Vitals scores.'
+      role: 'Full Stack Developer Intern',
+      company: 'KreupAI Technologies',
+      period: 'June 2026 – September 2026',
+      mode: 'Remote',
+      project: 'AuraOS HCM',
+      tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'REST APIs', 'PostgreSQL']
     },
     {
-      role: 'Full-Stack Developer',
-      company: 'Stripe',
-      period: '2021 – 2023',
-      desc: 'Built merchant dashboard features used by 1M+ businesses. Owned the payment analytics visualization system end-to-end.'
-    },
-    {
-      role: 'Frontend Developer',
-      company: 'Linear',
-      period: '2019 – 2021',
-      desc: 'Shipped the collaborative editing and keyboard shortcut systems. Core contributor to the design system.'
+      role: 'Software Developer Intern',
+      company: 'Wedzat Technologies Private Limited',
+      period: 'June 2026 – September 2026',
+      mode: 'Hybrid',
+      tech: ['React.js', 'REST APIs', 'Git', 'GitHub']
     }
   ],
   social: {
     github: 'https://github.com/Jagadesh-RV',
-    linkedin: 'https://www.linkedin.com/in/jagadesh-r-b6aba62a8',
+    linkedin: 'https://www.linkedin.com/in/jagadesh-r-b6aba62a8/',
     email: 'mailto:jagadeshrvs@gmail.com'
   }
 };

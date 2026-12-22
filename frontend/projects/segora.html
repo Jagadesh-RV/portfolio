@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEGORA — Secure AI Agent Authorization &amp; Governance | Jagadesh Ravikumar</title>
+  <meta name="description" content="SEGORA is a proposed Secure AI Agent Authorization and Governance Framework by Jagadesh Ravikumar covering identity verification, RAG policy retrieval, deterministic authorization, risk assessment, human approval, and tamper-evident audit logging.">
+  <meta name="author" content="Jagadesh Ravikumar">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#475569">
+  <link rel="canonical" href="__SITE_URL__/projects/segora">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Jagadesh Ravikumar">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="__SITE_URL__/projects/segora">
+  <meta property="og:title" content="SEGORA — Secure AI Agent Authorization &amp; Governance | Jagadesh Ravikumar">
+  <meta property="og:description" content="Proposed AI security research framework governing interactions between autonomous AI agents and protected resources.">
+  <meta property="og:image" content="__SITE_URL__/images/og-jagadesh-ravikumar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SEGORA AI Agent Governance Framework — Jagadesh Ravikumar">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SEGORA — Secure AI Agent Authorization &amp; Governance | Jagadesh Ravikumar">
+  <meta name="twitter:description" content="Proposed research framework for AI agent authorization, RAG policy retrieval, human approval, and tamper-evident audit logging.">
+  <meta name="twitter:image" content="__SITE_URL__/images/og-jagadesh-ravikumar.jpg">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <noscript>
+    <style>.fade-in { opacity: 1 !important; transform: none !important; }</style>
+  </noscript>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "__SITE_URL__/" },
+          { "@type": "ListItem", "position": 2, "name": "Research", "item": "__SITE_URL__/#research" },
+          { "@type": "ListItem", "position": 3, "name": "SEGORA", "item": "__SITE_URL__/projects/segora" }
+        ]
+      },
+      {
+        "@type": "CreativeWork",
+        "@id": "__SITE_URL__/projects/segora#research",
+        "name": "SEGORA — Secure AI Agent Authorization and Governance Framework",
+        "url": "__SITE_URL__/projects/segora",
+        "description": "Proposed security framework designed to govern interactions between AI agents and protected resources through identity verification, RAG-based policy retrieval, deterministic authorization, risk assessment, human approval workflows, controlled tool execution, and tamper-evident audit logging.",
+        "author": {
+          "@type": "Person",
+          "@id": "__SITE_URL__/#person",
+          "name": "Jagadesh Ravikumar",
+          "url": "__SITE_URL__/"
+        },
+        "keywords": "SEGORA, AI Agent Security, AI Governance, RAG Policy Retrieval, Deterministic Authorization, Audit Logging, Multi-Agent Permission Isolation"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav class="navbar" aria-label="Primary navigation">
+      <div class="container nav-container">
+        <a href="/" class="logo-container" style="align-items: center; gap: 12px;">
+          <img src="/images/jr-logo-icon.png" alt="Jagadesh Ravikumar JR logo" class="nav-logo" width="44" height="44" decoding="async">
+          <div class="logo-text">
+            <span class="logo-name">Jagadesh Ravikumar</span>
+            <span class="logo-title">Software Developer</span>
+          </div>
+        </a>
+        <div class="nav-links" id="nav-links">
+          <a href="/" class="nav-link">Home</a>
+          <a href="/#about" class="nav-link">About</a>
+          <a href="/#experience" class="nav-link">Experience</a>
+          <a href="/#skills" class="nav-link">Skills</a>
+          <a href="/#projects" class="nav-link">Projects</a>
+          <a href="/#research" class="nav-link active">Research</a>
+          <a href="/#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="flex items-center gap-4 nav-right-actions">
+          <a href="/Jagadesh_Resume.pdf" download="Jagadesh_Resume.pdf" class="btn btn-primary">
+            <i class="fa-solid fa-download" aria-hidden="true"></i> Download Resume
+          </a>
+        </div>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/#research">Research</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">SEGORA</span>
+        </nav>
+
+        <div class="project-detail-hero">
+          <div class="flex gap-2 flex-wrap mb-3">
+            <span class="section-kicker">AI Security · Agent Governance · Research</span>
+            <span class="status-badge research">Proposed Architecture Framework</span>
+          </div>
+          <h1 class="project-detail-title">SEGORA — Secure AI Agent Authorization and Governance Framework</h1>
+          <p class="text-muted text-lg" style="line-height: 1.8;">
+            SEGORA is a proposed security and governance framework designed by Jagadesh Ravikumar to control
+            interactions between autonomous AI agents and protected software resources, APIs, and tools.
+          </p>
+          <p class="note-box mt-4">
+            <strong>Research status disclosure:</strong> SEGORA is currently presented as a <strong>proposed research
+            and architecture framework</strong>. Architectural concepts described below are clearly distinguished from
+            experimentally verified production implementations.
+          </p>
+        </div>
+
+        <div class="card mt-10">
+          <h2 class="font-bold text-xl mb-4">Proposed Governance Architecture</h2>
+          <p class="text-sm text-muted mb-4">Conceptual request-to-execution pipeline separating probabilistic AI reasoning from deterministic authorization and audit controls:</p>
+          <div class="arch-svg-wrap">
+            <svg viewBox="0 0 920 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SEGORA proposed architecture diagram showing AI agents passing through identity verification, RAG policy retrieval, deterministic authorization, risk assessment, human approval workflow, controlled tool execution, and tamper-evident audit logging">
+              <!-- Row 1: Main flow -->
+              <rect x="16" y="42" width="132" height="78" rx="12" fill="#f5f3ff" stroke="#5b21b6" stroke-width="1.8"/>
+              <text x="82" y="74" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#4c1d95">AI Agents</text>
+              <text x="82" y="94" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" fill="#52525b">Permission</text>
+              <text x="82" y="108" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" fill="#52525b">Isolation</text>
+
+              <line x1="148" y1="81" x2="176" y2="81" stroke="#475569" stroke-width="2" marker-end="url(#arrow-segora)"/>
+
+              <rect x="180" y="42" width="142" height="78" rx="12" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+              <text x="251" y="74" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#1d1d1f">1. Identity</text>
+              <text x="251" y="92" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#1d1d1f">Verification</text>
+              <text x="251" y="110" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10" fill="#52525b">Integration Layer</text>
+
+              <line x1="322" y1="81" x2="350" y2="81" stroke="#475569" stroke-width="2" marker-end="url(#arrow-segora)"/>
+
+              <rect x="354" y="42" width="150" height="78" rx="12" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+              <text x="429" y="74" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#1d1d1f">2. Deterministic</text>
+              <text x="429" y="92" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#1d1d1f">Authorization</text>
+              <text x="429" y="110" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10" fill="#52525b">+ Risk Assessment</text>
+
+              <line x1="504" y1="81" x2="532" y2="81" stroke="#475569" stroke-width="2" marker-end="url(#arrow-segora)"/>
+
+              <rect x="536" y="42" width="152" height="78" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="1.8"/>
+              <text x="612" y="74" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#92400e">3. Human Approval</text>
+              <text x="612" y="92" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#52525b">Triggered by Risk</text>
+              <text x="612" y="108" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10" fill="#52525b">Workflow Gate</text>
+
+              <line x1="688" y1="81" x2="716" y2="81" stroke="#475569" stroke-width="2" marker-end="url(#arrow-segora)"/>
+
+              <rect x="720" y="42" width="180" height="78" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/>
+              <text x="810" y="74" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#166534">4. Controlled Tool</text>
+              <text x="810" y="92" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#166534">Execution</text>
+              <text x="810" y="110" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10" fill="#52525b">Protected Resources</text>
+
+              <!-- Row 2: RAG Policy Retrieval & Tamper-evident Audit Log -->
+              <rect x="334" y="168" width="190" height="74" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+              <text x="429" y="200" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#1e40af">RAG Policy Retrieval</text>
+              <text x="429" y="220" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" fill="#52525b">Context &amp; Governance Policies</text>
+              <line x1="429" y1="168" x2="429" y2="124" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arrow-blue)"/>
+
+              <rect x="576" y="168" width="324" height="74" rx="12" fill="#f1f5f9" stroke="#334155" stroke-width="1.6"/>
+              <text x="738" y="200" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#1d1d1f">Tamper-Evident Audit Logging</text>
+              <text x="738" y="220" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" fill="#52525b">Records Decisions, Approvals &amp; Tool Invocations</text>
+              <line x1="612" y1="120" x2="650" y2="164" stroke="#475569" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow-segora)"/>
+              <line x1="810" y1="120" x2="810" y2="164" stroke="#475569" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow-segora)"/>
+
+              <defs>
+                <marker id="arrow-segora" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                  <path d="M0,0 L0,6 L9,3 z" fill="#475569"/>
+                </marker>
+                <marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                  <path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/>
+                </marker>
+              </defs>
+            </svg>
+          </div>
+        </div>
+
+        <div class="detail-grid-2 mt-10">
+          <div class="card">
+            <h2 class="font-bold text-xl mb-4">Core Proposed Framework Components</h2>
+            <ul class="project-detail-list">
+              <li><strong>Agent Identity Verification:</strong> Authenticating requesting agents before evaluating protected actions.</li>
+              <li><strong>RAG for Policy Retrieval:</strong> Retrieving relevant governance rules and context for action evaluation.</li>
+              <li><strong>Deterministic Authorization:</strong> Enforcing explicit policy rules outside the LLM reasoning loop.</li>
+              <li><strong>Risk Assessment:</strong> Evaluating action sensitivity prior to execution.</li>
+              <li><strong>Human Approval Workflows:</strong> Routing higher-risk operations to human reviewers.</li>
+              <li><strong>Controlled Tool Execution:</strong> Mediating access to downstream APIs and protected resources.</li>
+              <li><strong>Tamper-Evident Audit Logging:</strong> Capturing verifiable records of authorization and execution events.</li>
+              <li><strong>Common Integration Interface:</strong> Standardizing how different agents plug into governance controls.</li>
+              <li><strong>Multi-Agent Permission Isolation:</strong> Preventing privilege bleed across collaborating agents.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h2 class="font-bold text-xl mb-4">Proposed Architecture vs. Verified Implementation</h2>
+            <ul class="project-detail-list">
+              <li><strong>Proposed (Research Design):</strong> Full end-to-end SEGORA framework architecture, multi-agent isolation policies, risk scoring workflow, and tamper-evident audit design.</li>
+              <li><strong>Not Claimed Yet:</strong> No production deployment, external security audit certification, or benchmarked experimental accuracy metrics are claimed on this page.</li>
+            </ul>
+            <p class="text-sm text-muted mt-4" style="line-height: 1.7;">
+              Keeping research proposals clearly separated from experimentally verified implementations ensures
+              accurate technical communication for recruiters, collaborators, and researchers.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex gap-4 mt-10 flex-wrap">
+          <a href="/projects/greengrid-ai" class="btn btn-outline">Previous: GreenGrid AI</a>
+          <a href="/" class="btn btn-primary">Back to Portfolio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container py-8 border-t flex justify-between items-center flex-wrap gap-4">
+    <p class="text-sm text-muted">© 2026 Jagadesh Ravikumar. All rights reserved.</p>
+    <div class="site-footer-links">
+      <a href="/">Home</a>
+      <a href="/projects/tamad">TaMaD</a>
+      <a href="/projects/ecivres">EcivreS</a>
+      <a href="/projects/greengrid-ai">GreenGrid AI</a>
+      <a href="https://github.com/Jagadesh-RV" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/jagadesh-r-b6aba62a8/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+
+</html>
